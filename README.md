@@ -1,10 +1,11 @@
 # tiny-tasks
 Offline & free to do list project
 
-### Want to DOWNLOAD / use it offline ?
+### Want to DOWNLOAD ?
 * **[Download Offline HTML File](https://github.com/Noctyx99/tiny-tasks/releases/download/v1.0/tiny-tasks.html)**
 Just double-click the downloaded file to save it on your device .
 
+PRO TIPS :
 *You can also bookmark / save it into browser or add a quick link to access it every time easily & quickly*
 + closing the tab won't delete the data 
 
