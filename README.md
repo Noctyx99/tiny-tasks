@@ -8,7 +8,7 @@ Just double-click the downloaded file to save it on your device .
 *You can also bookmark / save it into browser or add a quick link to access it every time easily & quickly*
 
 * **[Try it Live](https://noctyx99.github.io/tiny-tasks/)**
-*(Starts instantly in your browser—no sign-up needed)*
+*(if you want to try it before downloading)*
 
 + closing the tab won't delete the data 
 
