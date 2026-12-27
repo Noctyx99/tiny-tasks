@@ -1,4 +1,4 @@
-# tiny-tasks
+# Tiny Tasks
 Offline & free to do list project
 
 ### Want to DOWNLOAD ?
